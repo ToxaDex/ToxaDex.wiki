@@ -38,7 +38,7 @@ The API is designed to be intuitive and robust, enabling seamless integration in
 
 ## Support and Contributions
 We welcome contributions and feedback from the community. To report issues or suggest features:
-1. Open an issue on our [[GitHub Issues Page](https://github.com/YourUsername/ToxaDex/issues)].
+1. Open an issue on our [[GitHub Issues Page](https://github.com/ToxaDex/ToxaDex/issues)].
 2. Join our community discussions on [[Discord](https://discord.gg/YourInviteLink)].
 
 For direct support, email us at [[support@toxadex.tech](mailto:support@toxadex.tech)].
