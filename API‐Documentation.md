@@ -114,4 +114,4 @@ The API has a rate limit of **100 requests per minute**. If the limit is exceede
 
 ---
 
-For further assistance, contact our support team at [[support@toxadex.com](mailto:support@toxadex.com)].
+For further assistance, contact our support team at [[support@toxadex.tech](mailto:support@toxadex.tech)].
