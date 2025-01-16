@@ -4,12 +4,12 @@ ToxaDex leverages advanced AI and blockchain technology to deliver unparalleled 
 
 ## Table of Contents
 
-1. [[Overview](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#overview)](#overview)
-2. [[Features](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#features)](#features)
-3. [[Getting Started](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#getting-started)](#getting-started)
-4. [[API Documentation](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#api-documentation)](#api-documentation)
-5. [[Use Cases](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#use-cases)](#use-cases)
-6. [[Support and Contributions](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#support-and-contributions)](#support-and-contributions)
+1. [[Overview](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#overview)]
+2. [[Features](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#features)]
+3. [[Getting Started](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#getting-started)]
+4. [[API Documentation](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#api-documentation)]
+5. [[Use Cases](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#use-cases)]
+6. [[Support and Contributions](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#support-and-contributions)]
 
 ---
 
@@ -26,10 +26,10 @@ ToxaDex is a cutting-edge platform combining artificial intelligence and blockch
 To begin using ToxaDex:
 1. Clone the repository: `git clone https://github.com/ToxaDex/ToxaDex.git`
 2. Follow the installation instructions in the README.
-3. Access the [[API Documentation](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#api-documentation)](#api-documentation) to integrate with your project.
+3. Access the [[API Documentation](https://chatgpt.com/c/6788bf17-ae48-8010-888e-4d3fb422611f#api-documentation)] to integrate with your project.
 
 ## API Documentation
-The API is designed to be intuitive and robust, enabling seamless integration into your applications. For full documentation, visit the [[API Documentation Page](https://github.com/YourUsername/ToxaDex/wiki/API-Documentation)](https://github.com/YourUsername/ToxaDex/wiki/API-Documentation).
+The API is designed to be intuitive and robust, enabling seamless integration into your applications. For full documentation, visit the [[API Documentation Page](https://github.com/YourUsername/ToxaDex/wiki/API-Documentation)].
 
 ## Use Cases
 - Automating image-based workflows.
@@ -38,10 +38,10 @@ The API is designed to be intuitive and robust, enabling seamless integration in
 
 ## Support and Contributions
 We welcome contributions and feedback from the community. To report issues or suggest features:
-1. Open an issue on our [[GitHub Issues Page](https://github.com/YourUsername/ToxaDex/issues)](https://github.com/YourUsername/ToxaDex/issues).
-2. Join our community discussions on [[Discord](https://discord.gg/YourInviteLink)](https://discord.gg/YourInviteLink).
+1. Open an issue on our [[GitHub Issues Page](https://github.com/YourUsername/ToxaDex/issues)].
+2. Join our community discussions on [[Discord](https://discord.gg/YourInviteLink)].
 
-For direct support, email us at [[support@toxadex.com](mailto:support@toxadex.com)](mailto:support@toxadex.com).
+For direct support, email us at [[support@toxadex.tech](mailto:support@toxadex.tech)].
 
 ---
 
